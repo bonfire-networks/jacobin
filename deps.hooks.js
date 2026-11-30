@@ -23,7 +23,7 @@ let ExtensionHooks = {};
 // import { ComposerHooks } from "bonfire_ui_common/assets/js/composer"
 // import { CodeHooks } from "bonfire_ui_common/assets/js/code"
 
-// import { GeolocateHooks } from "bonfire_geolocate/assets/js/extension"
+import { GeolocateHooks } from "bonfire_geolocate/assets/js/extension"
 // import { KanbanHooks } from "bonfire_ui_kanban/assets/js/extension"
 
 // import { EncryptHooks } from "bonfire_encrypt/assets/js/extension"
@@ -36,6 +36,6 @@ import { TerminalHooks } from "bonfire_ui_console/assets/js/terminal.js"
 // import LiveSelect from "live_select/assets/js/live_select"
 import LiveSelect from "live_select/priv/static/live_select.min.js"
 
-Object.assign(ExtensionHooks, LiveSelect, NotifyHooks, TerminalHooks) // CopyHooks, TooltipHooks, EditorCkHooks, EditorQuillHooks
+Object.assign(ExtensionHooks, LiveSelect, NotifyHooks, TerminalHooks, GeolocateHooks) // CopyHooks, TooltipHooks, EditorCkHooks, EditorQuillHooks
 
 export { ExtensionHooks }

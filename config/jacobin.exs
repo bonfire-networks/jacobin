@@ -28,6 +28,7 @@ config :bonfire, :ui,
       muted: "#5c5c5c"
     ]
   ],
+  auth_layouts: ["minimal", "two_panels"],
   font_family: "Lateral",
   font_families: [
     "Lateral",
